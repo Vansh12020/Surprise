@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe6ef">
+  <title>For My Bestie ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="hearts-container"></div>
+
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <div class="tiny-label">A LITTLE SOMETHING FOR YOU ♡</div>
+      <h1>Hey, Bestie! 🌷</h1>
+      <p class="hero-subtitle">
+        Even if we're apart,<br>
+        you're always close to my heart.
+      </p>
+      <button class="main-btn" onclick="openSurprise()">
+        Open Your Surprise 💌
+      </button>
+      <p class="scroll-note">Scroll down, there's more for you ↓</p>
+    </div>
+  </header>
+
+  <!-- INTRODUCTION -->
+  <section class="section intro">
+    <span class="section-tag">A LITTLE REMINDER</span>
+    <h2>Distance is just a number ♡</h2>
+    <p>
+      We might not be able to meet for a while,
+      but that doesn't mean the fun, laughter needs to be stopped. I made it just for u, bas yaar agar kharab lage toh muh pe burai mat kr dena😭😭😭
+    </p>
+    <div class="heart-divider">♡ ♡ ♡</div>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="section countdown-section">
+    <span class="section-tag">THE DAY WE MEET AGAIN</span>
+    <h2>Our next hug is getting closer! 🥹</h2>
+    <p>Just a little countdown until we meet again.</p>
+
+    <div class="countdown" id="countdown">
+      <div class="time-box">
+        <span id="days">00</span>
+        <small>Days</small>
+      </div>
+      <div class="time-box">
+        <span id="hours">00</span>
+        <small>Hours</small>
+      </div>
+      <div class="time-box">
+        <span id="minutes">00</span>
+        <small>Minutes</small>
+      </div>
+      <div class="time-box">
+        <span id="seconds">00</span>
+        <small>Seconds</small>
+      </div>
+    </div>
+
+    <p id="countdown-message" class="soft-text">
+      Counting down to our next memory together ♡
+    </p>
+  </section>
+
+ 
+ 
+<!-- MUSIC -->
+<section class="section music-section">
+
+    <span class="section-tag">A MESSAGE FOR YOU</span>
+
+    <h2>Whenever you miss me 🎧</h2>
+
+    
+    <div class="music-card">
+
+        <div class="music-icon">💌</div>
+
+        <h3 id="song-title">A little message for you</h3>
+
+        <p id="music-status">
+            Recorded with love, just for you.
+        </p>
+
+        <!-- VOICE AUDIO -->
+        <audio id="music" preload="metadata">
+    <source src="./music/mysong.mp3.m4a" type="audio/mp4">
+</audio>
+
+        <!-- MUSIC CONTROLS -->
+        <div class="music-controls">
+
+            <button class="circle-btn"
+                onclick="previousSong()">
+                ⏮
+            </button>
+
+            <button class="play-btn"
+                id="play-button"
+                onclick="toggleMusic()">
+                ▶
+            </button>
+
+            <button class="circle-btn"
+                onclick="nextSong()">
+                ⏭
+            </button>
+
+        </div>
+
+        <!-- PROGRESS BAR -->
+        <div class="progress-area">
+
+            <span id="current-time">0:00</span>
+
+            <input
+                type="range"
+                id="progress"
+                min="0"
+                max="100"
+                value="0"
+                step="0.1"
+            >
+
+            <span id="duration">0:00</span>
+
+        </div>
+
+        <p class="music-hint">
+            Click play whenever you want a little company ♡
+        </p>
+
+    </div>
+
+</section>
+ 
+
+<!-- HER BEAUTIFUL PHOTOS -->
+
+<section class="section gallery-section">
+
+  <span class="section-tag">A LITTLE COLLECTION OF YOU 🎀</span>
+
+  <h2>My favourite girl ♡</h2>
+
+  <p>Just a few pictures of someone who makes
+  the world a little more beautiful.</p>
+
+  <div class="gallery">
+
+    <figure class="polaroid tilt-left">
+      <img src="./images/her1.jpg" alt="Photo 1">
+      <figcaption>Pretty as always 🎀</figcaption>
+    </figure>
+
+    <figure class="polaroid tilt-right">
+      <img src="./images/her2.jpg" alt="Photo 2">
+      <figcaption>That beautiful smile 💗</figcaption>
+    </figure>
+
+    <figure class="polaroid tilt-left">
+      <img src="./images/her3.jpg" alt="Photo 3">
+      <figcaption>My favourite distraction 🌸</figcaption>
+    </figure>
+
+    <figure class="polaroid tilt-right">
+      <img src="./images/her4.jpg" alt="Photo 4">
+      <figcaption>Just being you is enough ♡</figcaption>
+    </figure>
+
+  </div>
+</section>
+```
+
+<!-- FLIRTY SECTION -->
+<section class="flirty-section">
+
+  <span class="flirty-label">A LITTLE WARNING 💌</span>
+
+  <h2>
+    Stop being so pretty...
+    <span>It's distracting! ♡</span>
+  </h2>
+
+  <div class="flirty-card">
+
+    <div class="flirty-heart">💗</div>
+
+    <p class="flirty-main">
+      Waise yeh batao itni cute kaise ho     
+ <br><br>
+      Bina kuch kre koi itna cute aur accha kaise lag sakta h.
+    </p>
+
+    <div class="flirty-divider">✧･ﾟ: *✧･ﾟ:*</div>
+
+    <p class="flirty-bottom">
+    Smile looks great on u💗 <br>
+     So please keep smiling, keep being adorable, and stop stealing all my attention. It's getting difficult to concentrate. 😺💕
+    </p>
+
+    <div class="flirty-signature">
+      Aapka pyara mistiri(kyuki aapne ab tak mujhe koi nickname nhi diya h😭) ♡
+    </div>
+
+  </div>
+
+  <p class="flirty-footer">
+    Isko padh ke zyada khsuh mat ho jana, ki hawa mein udne lago😠.
+  </p>
+
+</section>
+
+
+<section class="video-section">
+
+  <span class="section-tag">A LITTLE SURPRISE FOR YOU 💗</span>
+
+  <h2>A rose for beauty queen</h2>
+
+  <div class="video-card">
+
+    <video autoplay muted loop playsinline>
+      <source src="videos/surprise.mp4" type="video/mp4">
+    </video>
+
+    <p>A little something to make you smile ♡</p>
+
+  </div>
+
+</section>
+
+
+
+  <!-- SECRET MESSAGES -->
+  <section class="section messages-section">
+    <span class="section-tag">OPEN WHENEVER YOU NEED ME</span>
+    <h2>Little letters for you 💌</h2>
+    <p>Choose one. I have something to tell you.</p>
+
+    <div class="message-buttons">
+      <button onclick="showLetter('miss')">🥺 When you miss me</button>
+      <button onclick="showLetter('sad')">🌧️ When you're sad</button>
+      <button onclick="showLetter('happy')">🌸 When you're happy</button>
+      <button onclick="showLetter('sleep')">🌙 Before you sleep</button>
+    </div>
+
+    <div class="letter-box" id="letter-box">
+      <div class="letter-heart">💗</div>
+      <p id="letter-text">Your little letter will appear here...</p>
+      <button class="close-letter" onclick="closeLetter()">Close ♡</button>
+    </div>
+  </section>
+
+  <!-- MINI GAME -->
+  <section class="section game-section">
+    <span class="section-tag">TIME FOR SOME FUN</span>
+    <h2>How well do you know us? 😋</h2>
+    <p>Let's see how much you remember!</p>
+
+    <div class="game-card">
+      <h3 id="question">Who is the more dramatic one?</h3>
+
+      <div class="answer-buttons">
+        <button onclick="answerGame(0)">Me 😂</button>
+        <button onclick="answerGame(1)">You 😭</button>
+      </div>
+
+      <p id="game-result">Choose your answer!</p>
+      <button class="next-question" onclick="nextQuestion()">
+        Next question →
+      </button>
+    </div>
+  </section>
+
+  <!-- VIRTUAL HUG -->
+  <section class="section hug-section">
+    <span class="section-tag">SENDING SOMETHING SPECIAL</span>
+    <h2>Need a hug? 🫂</h2>
+    <p>Here's a little virtual hug from me to you.</p>
+
+    <div class="hug-emoji" id="hug-emoji">🧸</div>
+
+    <button class="main-btn" onclick="sendHug()">
+      Tap for a hug! 💗
+    </button>
+
+    <p id="hug-message" class="soft-text">
+      Sending unlimited hugs your way ♡
+    </p>
+  </section>
+
+  <!-- FINAL MESSAGE -->
+  <footer class="footer">
+    <div class="footer-heart">♡</div>
+    <h2>Until we meet again...</h2>
+    <p>
+      Take care of yourself, keep smiling,
+      and never forget that you have someone
+      cheering for you always.
+    </p>
+    <h3>Made with endless love, just for you. 🎀</h3><br>
+   <h4> Aaj bahut tareef ho gyii😺😺. </h4><br>
+   <h5>Kisi ki nazar na lage.🧿Touchwood🧿</h5>
+    <p class="copyright">A little website, a lot of feelings. ♡</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
